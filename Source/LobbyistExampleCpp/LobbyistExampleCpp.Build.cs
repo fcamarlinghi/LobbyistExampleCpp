@@ -22,6 +22,7 @@ public class LobbyistExampleCpp : ModuleRules
 			"Lobbyist",
 			"NetCore",
 			"SlateCore",
+			"Slate",
 			"UMG",
 		});
 	}
